@@ -82,7 +82,14 @@
 	}
   ],
   "certificates": [],
-  "publications": [],
+  "publications": [
+    {
+      "name": "Quasi-polynomial Quantum Attack on RLWE over Subfields of Smooth-Degree Cyclotomic Fields",
+      "publisher": "Cryptology ePrint Archive, Paper 2026/3208",
+      "releaseDate": "2026-12",
+      "url": "https://eprint.iacr.org/2026/3208"
+    }
+  ],
   "skills": [],
   "languages": [],
   "services": [
