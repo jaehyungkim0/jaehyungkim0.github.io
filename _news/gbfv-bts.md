@@ -1,8 +1,8 @@
 ---
 layout: post
 inline: true
-date: 2026-08-15
+date: 2026-12-11
 related_posts: false
 ---
 
-My solo-authored paper [Bootstrapping GBFV with CKKS](https://eprint.iacr.org/2025/888) has been accepted to and will be presented at Asiacrypt 2026.
+I presented my work [Bootstrapping GBFV with CKKS](https://eprint.iacr.org/2025/888) at [Asiacrypt 2026](https://asiacrypt.iacr.org/2026/).
