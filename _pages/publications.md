@@ -15,10 +15,16 @@ See also [Google Scholar](https://scholar.google.com/citations?hl=ko&user=CDOzdz
 <div class="publications publication-index">
   <section>
     <h2>peer-reviewed</h2>
-    {% bibliography -f {{ site.scholar.bibliography }} --query @*[category!=preprint] %}
+    {% bibliography -f {{ site.scholar.bibliography }} --query @*[category!=preprint&&category!=ai-generated] %}
   </section>
-  <section>
-    <h2>preprints</h2>
-    {% bibliography -f {{ site.scholar.bibliography }} --query @*[category=preprint] %}
-  </section>
+  <div class="publication-column">
+    <section>
+      <h2>preprints</h2>
+      {% bibliography -f {{ site.scholar.bibliography }} --query @*[category=preprint] %}
+    </section>
+    <section>
+      <h2>primarily AI-generated</h2>
+      {% bibliography -f {{ site.scholar.bibliography }} --query @*[category=ai-generated] %}
+    </section>
+  </div>
 </div>

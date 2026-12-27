@@ -780,10 +780,16 @@ footer.sticky-bottom {
   }
 }
 
-// Show both publication categories within the first desktop viewport.
+// Stack the two shorter lists together beside the peer-reviewed papers.
 .publication-index {
   display: grid;
   gap: 1rem;
+
+  .publication-column > section + section {
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--global-divider-color);
+    padding-top: 1.25rem;
+  }
 
   @media (min-width: 840px) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -793,7 +799,7 @@ footer.sticky-bottom {
       padding-right: 1.5rem;
     }
 
-    > section + section {
+    > .publication-column {
       border-left: 1px solid var(--global-divider-color);
       padding-left: 1.5rem;
     }
